@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://infinitygobali.com"),
   title: "Infinity Go Bali | Tour, Villa, Transportation & Pocket WiFi",
   description:
     "Infinity Go adalah mitra perjalanan terpercaya di Bali. Kami menyediakan layanan Tour Organizer, Villa & Hotel Reservation, Transportation, dan Pocket WiFi untuk pengalaman wisata Bali terbaik Anda.",
@@ -21,16 +20,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Infinity Go Bali | Premium Travel Partner",
     description: "Discover the beauty of Bali with Infinity Go. Tour packages, villa bookings, and transportation services.",
-    url: "https://infinitygobali.com",
     siteName: "Infinity Go Bali",
-    images: [
-      {
-        url: "/og-image.png",
-        width: 1200,
-        height: 630,
-        alt: "Infinity Go Bali Logo",
-      },
-    ],
     locale: "id_ID",
     type: "website",
   },
@@ -38,7 +28,6 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Infinity Go Bali",
     description: "Your premium travel partner in Bali.",
-    images: ["/og-image.png"],
   },
 };
 
