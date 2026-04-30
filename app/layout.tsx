@@ -13,10 +13,31 @@ export const metadata: Metadata = {
     "pocket wifi bali",
     "infinity go bali",
   ],
+  icons: {
+    icon: "/icon.png",
+    apple: "/icon.png",
+  },
   openGraph: {
+    title: "Infinity Go Bali | Premium Travel Partner",
+    description: "Discover the beauty of Bali with Infinity Go. Tour packages, villa bookings, and transportation services.",
+    url: "https://infinitygobali.com",
+    siteName: "Infinity Go Bali",
+    images: [
+      {
+        url: "/og-image.png",
+        width: 800,
+        height: 800,
+        alt: "Infinity Go Bali Logo",
+      },
+    ],
+    locale: "id_ID",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
     title: "Infinity Go Bali",
     description: "Your premium travel partner in Bali.",
-    type: "website",
+    images: ["/og-image.png"],
   },
 };
 
