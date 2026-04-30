@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://infinitygobali.com"),
   title: "Infinity Go Bali | Tour, Villa, Transportation & Pocket WiFi",
   description:
     "Infinity Go adalah mitra perjalanan terpercaya di Bali. Kami menyediakan layanan Tour Organizer, Villa & Hotel Reservation, Transportation, dan Pocket WiFi untuk pengalaman wisata Bali terbaik Anda.",
@@ -25,8 +26,8 @@ export const metadata: Metadata = {
     images: [
       {
         url: "/og-image.png",
-        width: 800,
-        height: 800,
+        width: 1200,
+        height: 630,
         alt: "Infinity Go Bali Logo",
       },
     ],
